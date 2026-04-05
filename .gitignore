@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Pytest
+.pytest_cache/
+
+# Clive logs (données locales, pas dans le repo)
+.clive/logs/
+
+# Claude Code local settings
+.claude/
+
+# MCP config locale (contient des chemins absolus)
+.mcp.json
+
+# Environnement
+.env
+.venv/
