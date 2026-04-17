@@ -65,6 +65,25 @@ On peut ainsi tester le comportement de Vibe sur différents projets tout en am�
 | `ask_vibe_new` | Envoyer un prompt dans une nouvelle session | Nouvelle |
 | `vibe_status` | Vérifier que Vibe fonctionne + version | — |
 
+### autorisation pour claude :
+dans le fichier : settings.local.json de .claude, vous pouvez ajouter, pour autorisez les commandes de clive
+
+{
+  "permissions": {
+    "allow": [
+      "mcp__clive__clive_guide",
+      "mcp__clive__vibe_status",
+      "mcp__clive__ask_vibe_code"
+    ],
+    "deny": [],
+    "ask": []
+  },
+  "enabledMcpjsonServers": [
+    "clive"
+  ]
+}
+
+
 ## Variables d'environnement
 
 | Variable | Défaut | Description |
