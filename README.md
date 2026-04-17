@@ -67,7 +67,7 @@ On peut ainsi tester le comportement de Vibe sur diff√©rents projets tout en am√
 
 ### autorisation pour claude :
 dans le fichier : settings.local.json de .claude, vous pouvez ajouter, pour autorisez les commandes de clive
-
+```json
 {
   "permissions": {
     "allow": [
@@ -82,7 +82,7 @@ dans le fichier : settings.local.json de .claude, vous pouvez ajouter, pour auto
     "clive"
   ]
 }
-
+```
 
 ## Variables d'environnement
 
